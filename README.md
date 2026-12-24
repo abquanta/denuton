@@ -22,6 +22,16 @@ I build practical software, data workflows, and cloud infrastructure with an acc
 
 ---
 
+#### Featured Projects
+
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| [**abquanta.com**](https://github.com/YOUR_USERNAME/abquanta) | Cloud-native deployment & infrastructure-as-code | Terraform · AWS |
+| [**Bank CSV ETL Pipeline**](https://github.com/YOUR_USERNAME/bank-csv-etl) | Multi-account ingestion, cleaning & reconciliation | Python · Pandas · NumPy |
+| [**Creative Tech Tooling**](https://github.com/YOUR_USERNAME/creative-tech-tooling) | Lightweight CLI & media-processing automation | FFmpeg · Bash · Arch Linux |
+
+---
+
 #### Focus & Context
 
 - **Active Threads:** [`abquanta.com`](https://abquanta.com) · multi-account financial ETL · AWS Data Engineer prep
@@ -36,6 +46,4 @@ Replace YOUR_USERNAME with your exact GitHub handle and remove the comment tags 
 
 <p align="left">
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent&title_color=18181B&text_color=52525B&icon_color=18181B" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent&title_color=18181B&text_color=52525B" alt="Top Languages" />
-</p>
--->
+  <img height="150" src="
